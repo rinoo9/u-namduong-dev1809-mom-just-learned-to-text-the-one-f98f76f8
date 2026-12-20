@@ -9,10 +9,11 @@ from pathlib import Path
 
 
 def build_entry() -> str:
-    opener = 'Mom texted "call me" from the kitchen at dinner,'
-    middle = 'sent Aunt Rosa 23 thumbs-ups for "ok",'
-    closer = 'and signs every text "- Mom".'
-    return " ".join([opener, middle, closer])
+    greeting = "HI SWEETIE, THIS IS MOM TEXTING."
+    summons = "CALL ME, I AM IN THE KITCHEN."
+    check = "DID YOU GET THIS? REPLY OK. BY MYSELF."
+    signoff = "LOVE, MOM. - MOM"
+    return " ".join([greeting, summons, check, signoff])
 
 
 def output_dir() -> Path:
